@@ -98,10 +98,7 @@
 
   function getPendingUpdates() {
     const installed = getInstalledMap();
-    return state.apps.filter((app) => {
-      const rec = installed[app.id];
-      return rec && compareSemver(app.version, rec.version) > 0;
-    });
+    return state.apps.filter((app) => getEffectiveInstallState(app, installed).hasUpdate);
   }
 
   function updateUpdatesBadge() {
@@ -150,12 +147,81 @@
     return d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
   }
 
+  /* ---------- Native Android App Bridge (CK-Play.apk) ---------- */
+  function isNativeAndroidApp() {
+    try {
+      return Boolean(window.CKPlayNative && window.CKPlayNative.isNativeApp());
+    } catch {
+      return false;
+    }
+  }
+
+  function getNativeInstalledInfo(app) {
+    if (!isNativeAndroidApp() || app.platform !== 'android' || !app.packageId) {
+      return null;
+    }
+    try {
+      const raw = window.CKPlayNative.getInstalledInfo(app.packageId);
+      const parsed = JSON.parse(raw);
+      return parsed && parsed.installed ? parsed : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function launchNativeApp(app) {
+    if (!isNativeAndroidApp() || !app.packageId) return false;
+    try {
+      const ok = window.CKPlayNative.launchApp(app.packageId);
+      if (!ok) showToast(`Could not launch ${app.name}`);
+      return ok;
+    } catch {
+      return false;
+    }
+  }
+
+  function getEffectiveInstallState(app, installedMap) {
+    const nativeInfo = getNativeInstalledInfo(app);
+    if (nativeInfo) {
+      const hasUpdate = compareSemver(app.version, nativeInfo.versionName) > 0;
+      return {
+        installed: true,
+        nativeDetected: true,
+        installedVersion: nativeInfo.versionName,
+        hasUpdate,
+      };
+    }
+    const rec = installedMap[app.id];
+    if (rec) {
+      const hasUpdate = compareSemver(app.version, rec.version) > 0;
+      return {
+        installed: true,
+        nativeDetected: false,
+        installedVersion: rec.version,
+        installedAt: rec.installedAt,
+        hasUpdate,
+      };
+    }
+    return { installed: false, nativeDetected: false, hasUpdate: false };
+  }
+
   /* ---------- Direct APK / File Download ---------- */
   function triggerInstall(app) {
     const url = resolveUrl(app.downloadUrl);
     recordInstall(app);
 
-    // Direct anchor download (opens APK download immediately on Android Chrome/Edge/Samsung Internet)
+    // Inside native CK Play Android APK: download natively with live progress bar + auto-launch PackageInstaller!
+    if (isNativeAndroidApp() && app.platform === 'android') {
+      window.CKPlayNative.downloadAndInstall(
+        url,
+        app.fileName || `${app.id}.apk`,
+        app.name
+      );
+      render();
+      return;
+    }
+
+    // Browser fallback: direct HTTPS anchor download (zero zips)
     const a = document.createElement('a');
     a.href = url;
     if (app.fileName && app.downloadUrl.startsWith('apks/')) {
@@ -181,13 +247,25 @@
     const saved = localStorage.getItem(THEME_KEY);
     if (saved === 'dark' || saved === 'light') {
       document.documentElement.setAttribute('data-theme', saved);
+      if (isNativeAndroidApp()) {
+        try { window.CKPlayNative.setTheme(saved); } catch {}
+      }
     }
     document.getElementById('btn-theme')?.addEventListener('click', () => {
       const curr = document.documentElement.getAttribute('data-theme');
       const next = curr === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', next);
       localStorage.setItem(THEME_KEY, next);
+      if (isNativeAndroidApp()) {
+        try { window.CKPlayNative.setTheme(next); } catch {}
+      }
     });
+
+    // Auto-refresh installed badges whenever user returns from Android PackageInstaller
+    window.onCKPlayNativeResume = () => {
+      updateUpdatesBadge();
+      render();
+    };
   }
 
   /* ---------- Modals ---------- */
@@ -375,23 +453,24 @@
 
     let html = '';
 
-    // 1. PWA Add-to-Home-Screen callout strip (shown on Android storefront)
-    if (platform === 'android' && !isSearching && !stripDismissed) {
+    // 1. Native Android CK Play APK Download Strip (shown in browsers, hidden when already inside CK-Play.apk)
+    if (platform === 'android' && !isSearching && !stripDismissed && !isNativeAndroidApp()) {
+      const ckApkHref = state.store.nativeApkUrl || 'apks/CK-Play.apk';
+      const ckApkSize = state.store.nativeApkSize || '122 KB';
       html += `
-        <section class="install-strip" aria-label="Install CK Play on Phone">
+        <section class="install-strip" aria-label="Get CK Play Android App">
           <div class="install-strip-left">
             <img src="assets/icons/ck-play-192.png" alt="CK Play" class="install-strip-icon" />
             <div>
-              <h2 class="install-strip-title">Install CK Play like a native Android app</h2>
-              <p class="install-strip-desc">No more downloading zip files. Tap any app below for direct 1-tap APK installation — or share this link with friends.</p>
+              <h2 class="install-strip-title">Get the CK Play Android App (${esc(ckApkSize)} APK)</h2>
+              <p class="install-strip-desc">Install CK Play directly on your phone for 1-tap in-app APK installs, automatic update detection, and native Open buttons.</p>
             </div>
           </div>
           <div class="install-strip-actions">
-            ${
-              state.deferredPwaPrompt
-                ? `<button class="btn btn-primary btn-sm" id="btn-pwa-install">Add to Home Screen</button>`
-                : `<button class="btn btn-primary btn-sm" id="btn-open-install-guide">Install Guide</button>`
-            }
+            <a href="${esc(ckApkHref)}" download="CK-Play.apk" class="btn btn-primary btn-sm" id="btn-download-ckplay-apk">
+              ${ICON_DOWNLOAD} Download CK Play APK
+            </a>
+            <button class="btn btn-secondary btn-sm" id="btn-ckplay-apk-qr">APK QR</button>
             <button class="btn btn-ghost btn-sm" id="btn-dismiss-strip" aria-label="Dismiss">&times;</button>
           </div>
         </section>
@@ -496,13 +575,16 @@
       html += `<section class="app-grid" aria-label="App Catalog">`;
       html += filtered
         .map((app) => {
-          const rec = installedMap[app.id];
-          const hasUpdate = rec && compareSemver(app.version, rec.version) > 0;
-          const isInstalledSame = rec && !hasUpdate;
+          const eff = getEffectiveInstallState(app, installedMap);
+          const hasUpdate = eff.hasUpdate;
+          const canOpenNative = eff.nativeDetected && !hasUpdate;
+          const isInstalledSame = eff.installed && !hasUpdate;
           const ctaLabel =
             app.platform === 'android'
               ? hasUpdate
-                ? 'Update APK'
+                ? 'Update'
+                : canOpenNative
+                ? 'Open'
                 : isInstalledSame
                 ? 'Reinstall'
                 : 'Install'
@@ -525,6 +607,7 @@
                     <span class="stat-pill">v${esc(app.version)}</span>
                     <span class="stat-pill">${esc(app.sizeLabel)}</span>
                     ${hasUpdate ? `<span class="stat-pill stat-pill-update">Update!</span>` : ''}
+                    ${canOpenNative ? `<span class="stat-pill stat-pill-update">Installed</span>` : ''}
                   </div>
                 </div>
               </div>
@@ -540,9 +623,11 @@
                   <button class="btn btn-ghost btn-sm" data-share-id="${esc(app.id)}" title="Share app link & QR">
                     ${ICON_SHARE}
                   </button>
-                  <button class="btn ${isInstalledSame ? 'btn-soft' : 'btn-primary'} btn-sm" data-install-id="${esc(app.id)}">
-                    ${ctaLabel}
-                  </button>
+                  ${
+                    canOpenNative
+                      ? `<button class="btn btn-soft btn-sm" data-launch-id="${esc(app.id)}">Open</button>`
+                      : `<button class="btn ${isInstalledSame ? 'btn-soft' : 'btn-primary'} btn-sm" data-install-id="${esc(app.id)}">${ctaLabel}</button>`
+                  }
                 </div>
               </div>
             </article>
@@ -571,16 +656,15 @@
     root.innerHTML = html;
 
     // Bind Storefront events
-    root.querySelector('#btn-pwa-install')?.addEventListener('click', async () => {
-      if (!state.deferredPwaPrompt) return;
-      state.deferredPwaPrompt.prompt();
-      const { outcome } = await state.deferredPwaPrompt.userChoice;
-      state.deferredPwaPrompt = null;
-      if (outcome === 'accepted') showToast('CK Play added to your Home Screen!');
-      render();
+    root.querySelector('#btn-ckplay-apk-qr')?.addEventListener('click', () => {
+      const apkUrl = `${getShareBaseUrl().replace(/\/?$/, '/')}${state.store.nativeApkUrl || 'apks/CK-Play.apk'}`;
+      openShareModal(
+        'Install CK Play Android App',
+        apkUrl,
+        'Scan with your Android camera to download CK-Play.apk (122 KB) directly to your phone.'
+      );
     });
 
-    root.querySelector('#btn-open-install-guide')?.addEventListener('click', openInstallGuideModal);
     root.querySelector('#btn-dismiss-strip')?.addEventListener('click', () => {
       sessionStorage.setItem(STRIP_DISMISSED_KEY, '1');
       render();
@@ -650,16 +734,31 @@
       });
     });
 
+    container.querySelectorAll('[data-launch-id]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const app = state.apps.find((a) => a.id === btn.dataset.launchId);
+        if (app) launchNativeApp(app);
+      });
+    });
+
     container.querySelectorAll('[data-share-id]').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
         const app = state.apps.find((a) => a.id === btn.dataset.shareId);
         if (app) {
-          openShareModal(
-            `Share ${app.name}`,
-            getAppShareUrl(app),
-            `Direct CK Play link for ${app.name} v${app.version} (${app.sizeLabel})`
-          );
+          if (isNativeAndroidApp()) {
+            window.CKPlayNative.shareText(
+              `Install ${app.name} on CK Play`,
+              `Download ${app.name} v${app.version} directly on Android (no zip): ${getAppShareUrl(app)}`
+            );
+          } else {
+            openShareModal(
+              `Share ${app.name}`,
+              getAppShareUrl(app),
+              `Direct CK Play link for ${app.name} v${app.version} (${app.sizeLabel})`
+            );
+          }
         }
       });
     });
@@ -693,8 +792,9 @@
     }
 
     const installedMap = getInstalledMap();
-    const rec = installedMap[app.id];
-    const hasUpdate = rec && compareSemver(app.version, rec.version) > 0;
+    const eff = getEffectiveInstallState(app, installedMap);
+    const hasUpdate = eff.hasUpdate;
+    const canOpenNative = eff.nativeDetected && !hasUpdate;
     const isAndroid = app.platform === 'android';
 
     const qrTargetUrl = state.qrMode === 'apk' ? getAppPublicApkUrl(app) : getAppShareUrl(app);
@@ -741,16 +841,21 @@
           </div>
 
           <div class="detail-actions">
-            <button class="btn btn-primary btn-lg" id="btn-detail-install">
-              ${ICON_DOWNLOAD}
-              ${
-                isAndroid
-                  ? hasUpdate
-                    ? `Update to v${esc(app.version)} APK`
-                    : `Install APK (${esc(app.sizeLabel)})`
-                  : `Download ${esc(app.fileName || app.name)}`
-              }
-            </button>
+            ${
+              canOpenNative
+                ? `<button class="btn btn-primary btn-lg" id="btn-detail-launch">Open App</button>
+                   <button class="btn btn-soft" id="btn-detail-install">${ICON_DOWNLOAD} Reinstall APK</button>`
+                : `<button class="btn btn-primary btn-lg" id="btn-detail-install">
+                    ${ICON_DOWNLOAD}
+                    ${
+                      isAndroid
+                        ? hasUpdate
+                          ? `Update to v${esc(app.version)} APK`
+                          : `Install APK (${esc(app.sizeLabel)})`
+                        : `Download ${esc(app.fileName || app.name)}`
+                    }
+                  </button>`
+            }
             <button class="btn btn-secondary" id="btn-detail-share">
               ${ICON_SHARE} Share with Friends
             </button>
@@ -761,8 +866,8 @@
             }
           </div>
           ${
-            rec
-              ? `<p style="margin:12px 0 0;font-size:13px;color:var(--text-secondary);">Last downloaded on this device: <strong>v${esc(rec.version)}</strong> (${formatDate(rec.installedAt)})</p>`
+            eff.installed
+              ? `<p style="margin:12px 0 0;font-size:13px;color:var(--text-secondary);">${eff.nativeDetected ? 'Installed on this Android device:' : 'Last downloaded on this device:'} <strong>v${esc(eff.installedVersion)}</strong>${eff.installedAt ? ` (${formatDate(eff.installedAt)})` : ''}</p>`
               : ''
           }
         </div>
@@ -945,13 +1050,21 @@
     root.querySelector('#btn-detail-back')?.addEventListener('click', () => {
       navigate(isAndroid ? '#apps' : '#windows');
     });
+    root.querySelector('#btn-detail-launch')?.addEventListener('click', () => launchNativeApp(app));
     root.querySelector('#btn-detail-install')?.addEventListener('click', () => triggerInstall(app));
     root.querySelector('#btn-detail-share')?.addEventListener('click', () => {
-      openShareModal(
-        `Share ${app.name}`,
-        getAppShareUrl(app),
-        `Send this link to friends so they can install ${app.name} v${app.version} directly.`
-      );
+      if (isNativeAndroidApp()) {
+        window.CKPlayNative.shareText(
+          `Install ${app.name} on CK Play`,
+          `Download ${app.name} v${app.version} directly on Android (no zip): ${getAppShareUrl(app)}`
+        );
+      } else {
+        openShareModal(
+          `Share ${app.name}`,
+          getAppShareUrl(app),
+          `Send this link to friends so they can install ${app.name} v${app.version} directly.`
+        );
+      }
     });
     root.querySelector('#btn-detail-edit-console')?.addEventListener('click', () => {
       state.consoleEditingId = app.id;
