@@ -10,9 +10,54 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-09T07:35:00Z"
+    "updatedAt": "2026-12-10T11:54:37Z"
   },
   "apps": [
+    {
+      "id": "callvault",
+      "name": "CallVault",
+      "subtitle": "Cellular & WhatsApp/VoIP call recorder with Speakerphone Mute-Fix, Google Drive backup & 1-tap sharing",
+      "developer": "Chouaibe · Antigravity",
+      "platform": "android",
+      "category": "Tools & Utilities",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "releaseDate": "2026-12-10",
+      "sizeBytes": 1599855,
+      "sizeLabel": "1.5 MB",
+      "minOs": "Android 8.0+",
+      "rating": 5.0,
+      "downloads": 1,
+      "featured": true,
+      "featuredBadge": "New Release",
+      "accentColor": "#10B981",
+      "icon": "assets/icons/callvault.png",
+      "downloadUrl": "apks/CallVault-v1.0.0.apk",
+      "fileName": "CallVault-v1.0.0.apk",
+      "sha256": "c113e0f1aad89c6862dba2fb05c3def624520bbf0fab26d0c5a6dd939cc336e7",
+      "packageId": "com.chouaibe.callvault",
+      "tags": [
+        "Call Recorder",
+        "WhatsApp",
+        "VoIP",
+        "Google Drive",
+        "Speaker Fix"
+      ],
+      "whatsNew": [
+        "Initial v1.0.0 release built to replace Cube ACR and fix the cellular loudspeaker ON/OFF bidirectional mute bug.",
+        "Safe Speakerphone Toggle Guard passively observes audio routes and cleanly releases AudioRecord during HAL switches before seamlessly resuming into the same recording.",
+        "Connects to Google Drive via 60-second Personal Drive Bridge (never expires) or Direct OAuth 2.0 PKCE with background auto-backup & Wi-Fi-only option.",
+        "1-tap Share via Android FileProvider (Audio File or Google Drive Link) plus multi-select batch sharing and interactive waveform player."
+      ],
+      "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
+      "highlights": [
+        "Fixes cellular Loudspeaker ON → OFF mute bug (Safe Speaker Toggle Guard)",
+        "Auto-records Phone Calls, WhatsApp, Telegram, Messenger, Signal, Viber, Zoom & Teams",
+        "Google Drive cloud backup (Auto-sync, Wi-Fi-only option, Instant Bridge & Direct OAuth 2.0)",
+        "1-tap Share audio files (.m4a/.wav) or Google Drive links to WhatsApp, Gmail & more",
+        "Interactive waveform player with speed control (0.75x–2x) & Voice Clarity Gain Boost"
+      ]
+    },
     {
       "id": "novastream-iptv",
       "name": "NovaStream IPTV",
@@ -38,7 +83,13 @@
       "githubRepo": "chouaibe-k/novastream-app",
       "sourceUrl": "https://github.com/chouaibe-k/novastream-app",
       "packageId": "com.novastream.iptv",
-      "tags": ["IPTV", "Live TV", "VPN Shield", "Streaming", "No Ads"],
+      "tags": [
+        "IPTV",
+        "Live TV",
+        "VPN Shield",
+        "Streaming",
+        "No Ads"
+      ],
       "whatsNew": [
         "Netflix-inspired pure #000000 black cinema canvas with Featured Live Hero Banner and instant playback.",
         "Built-in VPN & Anti-Block Shield with Encrypted DNS-over-HTTPS (Cloudflare 1.1.1.1 / Google 8.8.8.8).",
@@ -77,7 +128,13 @@
       "fileName": "PhoneCam-Android.apk",
       "sha256": "8f19a07608a3d8c4a87f9e4d55a1c8927d2b7f5b502757291aad5c41d1dc4515",
       "packageId": "com.phonecam.app",
-      "tags": ["Webcam", "CameraX", "Wi-Fi", "USB", "Zoom / OBS"],
+      "tags": [
+        "Webcam",
+        "CameraX",
+        "Wi-Fi",
+        "USB",
+        "Zoom / OBS"
+      ],
       "whatsNew": [
         "Initial official Android APK release built with native Kotlin & CameraX.",
         "Zero-config Wi-Fi UDP auto-discovery and ultra-low-latency USB ADB bridge.",
@@ -117,7 +174,13 @@
       "githubRepo": "chouaibe-k/aegisguard-mobile-security",
       "sourceUrl": "https://github.com/chouaibe-k/aegisguard-mobile-security",
       "packageId": "com.aegisguard.security.debug",
-      "tags": ["Anti-Spyware", "Privacy", "Firewall", "Camera Guard", "Android 15"],
+      "tags": [
+        "Anti-Spyware",
+        "Privacy",
+        "Firewall",
+        "Camera Guard",
+        "Android 15"
+      ],
       "whatsNew": [
         "Official v1.0.0 Android release engineered for modern Android 15 (API 35).",
         "Real-time PrivacySentinel foreground daemon monitors silent background camera and microphone activation.",
@@ -155,7 +218,13 @@
       "githubRepo": "chouaibe-k/omnifetch-downloader",
       "sourceUrl": "https://github.com/chouaibe-k/omnifetch-downloader",
       "packageId": "com.omnifetch.app",
-      "tags": ["YouTube 4K", "TikTok Clean", "MP3 Audio", "Subtitles", "Reels"],
+      "tags": [
+        "YouTube 4K",
+        "TikTok Clean",
+        "MP3 Audio",
+        "Subtitles",
+        "Reels"
+      ],
       "whatsNew": [
         "Official Android APK release with instant clipboard link paste and quality picker.",
         "Clean HD TikTok download without bouncing watermark or username overlay.",
@@ -192,7 +261,13 @@
       "fileName": "TorrentPulse.apk",
       "sha256": "4817095231bd85e669c09bbe47f7dd5fe141653c854e78fd4d66f5913fe6ef2d",
       "packageId": "com.seedvault.torrentpulse",
-      "tags": ["Streaming", "Cast / TV", "Subtitles", "Sync", "Media Player"],
+      "tags": [
+        "Streaming",
+        "Cast / TV",
+        "Subtitles",
+        "Sync",
+        "Media Player"
+      ],
       "whatsNew": [
         "Cross-Device Real-Time Sync between laptop browser web app and Android phone.",
         "Built-in Cyber Media Player with Google Cast, Chromecast & Smart TV casting support.",
@@ -230,7 +305,13 @@
       "githubRepo": "chouaibe-k/bt-battery-tray",
       "sourceUrl": "https://github.com/chouaibe-k/bt-battery-tray",
       "installCommand": "irm https://raw.githubusercontent.com/chouaibe-k/bt-battery-tray/main/Install.bat -OutFile Install.bat; .\\Install.bat",
-      "tags": ["Windows Tray", "Bluetooth", "Battery", "C#", "Auto-Update"],
+      "tags": [
+        "Windows Tray",
+        "Bluetooth",
+        "Battery",
+        "C#",
+        "Auto-Update"
+      ],
       "whatsNew": [
         "Native lightweight C# Windows tray app with live Bluetooth battery percentage polling.",
         "Supports wireless keyboards, mice, headsets, and earbuds with low-battery alerts.",
@@ -267,7 +348,13 @@
       "githubRepo": "chouaibe-k/feather-os",
       "sourceUrl": "https://github.com/chouaibe-k/feather-os",
       "installCommand": "curl -fsSL https://raw.githubusercontent.com/chouaibe-k/feather-os/main/setup.sh | sudo bash",
-      "tags": ["Old Laptops", "Windows Style", "Antivirus", "Auto-Pilot", "140MB RAM"],
+      "tags": [
+        "Old Laptops",
+        "Windows Style",
+        "Antivirus",
+        "Auto-Pilot",
+        "140MB RAM"
+      ],
       "whatsNew": [
         "Dual-boot directly from Windows with Q4OS Windows Setup — zero BIOS or USB required.",
         "5-Layer Security Fortress: UFW firewall, Cloudflare/Quad9 malware DNS shield, and daily ClamAV scan.",
