@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-10T11:54:37Z"
+    "updatedAt": "2026-12-10T21:09:14Z"
   },
   "apps": [
     {
@@ -20,11 +20,11 @@
       "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "1.0.0",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "versionCode": 2,
       "releaseDate": "2026-12-10",
-      "sizeBytes": 1599855,
-      "sizeLabel": "1.5 MB",
+      "sizeBytes": 1668503,
+      "sizeLabel": "1.6 MB",
       "minOs": "Android 8.0+",
       "rating": 5.0,
       "downloads": 1,
@@ -32,9 +32,9 @@
       "featuredBadge": "New Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v1.0.0.apk",
-      "fileName": "CallVault-v1.0.0.apk",
-      "sha256": "c113e0f1aad89c6862dba2fb05c3def624520bbf0fab26d0c5a6dd939cc336e7",
+      "downloadUrl": "apks/CallVault-v1.1.0.apk",
+      "fileName": "CallVault-v1.1.0.apk",
+      "sha256": "2aab7e94d8c45ad9dd08742644a9eb857eed8a81ebe4a68fb685ba1a1b944740",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
@@ -44,10 +44,9 @@
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Initial v1.0.0 release built to replace Cube ACR and fix the cellular loudspeaker ON/OFF bidirectional mute bug.",
-        "Safe Speakerphone Toggle Guard passively observes audio routes and cleanly releases AudioRecord during HAL switches before seamlessly resuming into the same recording.",
-        "Connects to Google Drive via 60-second Personal Drive Bridge (never expires) or Direct OAuth 2.0 PKCE with background auto-backup & Wi-Fi-only option.",
-        "1-tap Share via Android FileProvider (Audio File or Google Drive Link) plus multi-select batch sharing and interactive waveform player."
+        "Play-Protect-safe v1.1.0: removed AccessibilityService & Call Log permissions that triggered Android 14/15 Enhanced Fraud Protection.",
+        "Added native passive CallMonitorService using Android's AudioManager.OnModeChangedListener for automatic WhatsApp & VoIP detection.",
+        "Added full Android 14/15 adaptive launcher icon and kept the Safe Speakerphone Toggle Guard, Google Drive backup & 1-tap sharing."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
