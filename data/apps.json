@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-23T08:40:05Z"
+    "updatedAt": "2026-12-23T09:00:58Z"
   },
   "apps": [
     {
@@ -62,8 +62,8 @@
       "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "1.3.0",
-      "versionCode": 5,
+      "version": "1.4.0",
+      "versionCode": 6,
       "releaseDate": "2026-12-23",
       "sizeBytes": 2025801,
       "sizeLabel": "1.9 MB",
@@ -74,9 +74,9 @@
       "featuredBadge": "New Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v1.3.0.apk",
-      "fileName": "CallVault-v1.3.0.apk",
-      "sha256": "2770073e6b55bba9771fb344a1ced215f4ab1826b8fb1b6e5f1d2ef7c177e1cd",
+      "downloadUrl": "apks/CallVault-v1.4.0.apk",
+      "fileName": "CallVault-v1.4.0.apk",
+      "sha256": "342e7fedd35e6425bc7bdcc9e0de664062194922ed62e898129d71c7130064d0",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
@@ -86,9 +86,9 @@
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Built-in In-App Auto-Updater: checks chouaibe-k/CallVault/main/version.json & CK Play automatically on every launch and installs future updates in 1 tap.",
-        "Native 1-tap 'Sign in with Google' via Google Play Services AuthorizationClient for automatic Google Drive backup.",
-        "Includes Play-Protect-safe manifest, Android 14/15 launch fix, Safe Speakerphone Toggle Guard & 1-tap Call Sharing."
+        "Fixed Android 14–16 background crashing & missed calls by unifying Cellular/WhatsApp monitoring and recording into one single foreground service.",
+        "Added ERROR_DEAD_OBJECT audio stream auto-recovery & rock-solid 16 kHz HD WAV default recording.",
+        "Added instant zero-setup Save Directly to Google Drive App on every recording's cloud button + built-in In-App Auto-Updater."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
