@@ -10,14 +10,14 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-23T06:06:40Z"
+    "updatedAt": "2026-12-23T08:12:13Z"
   },
   "apps": [
     {
       "id": "sim-clean",
       "name": "SimClean",
       "subtitle": "Hide dual SIM signal icons in the status bar while keeping both SIMs active",
-      "developer": "Chouaibe \u00b7 Antigravity",
+      "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
       "version": "1.1.0",
@@ -59,14 +59,14 @@
       "id": "callvault",
       "name": "CallVault",
       "subtitle": "Cellular & WhatsApp/VoIP call recorder with Speakerphone Mute-Fix, Google Drive backup & 1-tap sharing",
-      "developer": "Chouaibe \u00b7 Antigravity",
+      "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "1.1.1",
-      "versionCode": 3,
-      "releaseDate": "2026-12-10",
-      "sizeBytes": 1701991,
-      "sizeLabel": "1.6 MB",
+      "version": "1.2.0",
+      "versionCode": 4,
+      "releaseDate": "2026-12-23",
+      "sizeBytes": 2009353,
+      "sizeLabel": "1.9 MB",
       "minOs": "Android 8.0+",
       "rating": 5.0,
       "downloads": 1,
@@ -74,9 +74,9 @@
       "featuredBadge": "New Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v1.1.1.apk",
-      "fileName": "CallVault-v1.1.1.apk",
-      "sha256": "0bc7cd92210a7a5d1104c398c23a77f12194e6c27a4c1b0e1a2181be1b8c853c",
+      "downloadUrl": "apks/CallVault-v1.2.0.apk",
+      "fileName": "CallVault-v1.2.0.apk",
+      "sha256": "38778484661067a6a2c4bee179baa803ad8623dfdb71e02f9522cbdc01fe842e",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
@@ -86,24 +86,24 @@
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Fixed Android 14/15 first-launch crash caused by starting the microphone foreground service before RECORD_AUDIO permission was granted.",
-        "Hardened R8 keep rules for CallVaultViewModel/WorkManager and added a crisp monochrome vector notification icon.",
-        "Play-Protect-safe manifest with Safe Speakerphone Toggle Guard, Google Drive backup & 1-tap call sharing."
+        "Added native 1-tap 'Sign in with Google' via Google Play Services AuthorizationClient — no scripts or OAuth Client IDs to paste inside the app.",
+        "Silent background token refresh keeps automatic Google Drive call backups running cleanly.",
+        "Includes Play-Protect-safe manifest, Android 14/15 launch fix, Safe Speakerphone Toggle Guard & 1-tap Call Sharing."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
-        "Fixes cellular Loudspeaker ON \u2192 OFF mute bug (Safe Speaker Toggle Guard)",
+        "Fixes cellular Loudspeaker ON → OFF mute bug (Safe Speaker Toggle Guard)",
         "Auto-records Phone Calls, WhatsApp, Telegram, Messenger, Signal, Viber, Zoom & Teams",
         "Google Drive cloud backup (Auto-sync, Wi-Fi-only option, Instant Bridge & Direct OAuth 2.0)",
         "1-tap Share audio files (.m4a/.wav) or Google Drive links to WhatsApp, Gmail & more",
-        "Interactive waveform player with speed control (0.75x\u20132x) & Voice Clarity Gain Boost"
+        "Interactive waveform player with speed control (0.75x–2x) & Voice Clarity Gain Boost"
       ]
     },
     {
       "id": "novastream-iptv",
       "name": "NovaStream IPTV",
       "subtitle": "Cinema-grade IPTV player with Netflix UI & built-in VPN shield",
-      "developer": "Chouaibe \u00b7 Antigravity",
+      "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Media & Video",
       "version": "1.4.0",
@@ -142,14 +142,14 @@
         "Built-in Encrypted DNS-over-HTTPS Shield",
         "Custom SOCKS5 / HTTP Proxy Tunnel support",
         "Fast Xtream Codes login & automatic updates",
-        "Zero ads, zero trackers \u2014 direct signed APK"
+        "Zero ads, zero trackers — direct signed APK"
       ]
     },
     {
       "id": "phonecam",
       "name": "PhoneCam",
       "subtitle": "Turn your Android phone into a low-latency Windows PC virtual webcam",
-      "developer": "Chouaibe \u00b7 Antigravity",
+      "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
       "version": "1.0.0",
@@ -194,7 +194,7 @@
       "id": "aegisguard-security",
       "name": "AegisGuard Security",
       "subtitle": "Real-time anti-spyware, camera/mic snooping & call wiretap fortress",
-      "developer": "Chouaibe \u00b7 Antigravity",
+      "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Security",
       "version": "1.0.0",
@@ -233,14 +233,14 @@
         "Call eavesdropping & wiretapping detection",
         "Accessibility keylogger & OTP snoop guard",
         "Multi-stage stalkerware & APK heuristic scanner",
-        "100% on-device privacy \u2014 zero cloud telemetry"
+        "100% on-device privacy — zero cloud telemetry"
       ]
     },
     {
       "id": "omnifetch-downloader",
       "name": "OmniFetch Downloader",
       "subtitle": "Universal 4K video, clean watermark-free TikTok & MP3 audio downloader",
-      "developer": "Chouaibe \u00b7 Antigravity",
+      "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Media & Video",
       "version": "1.0.0",
@@ -284,7 +284,7 @@
       "id": "torrentpulse",
       "name": "TorrentPulse",
       "subtitle": "Fast mobile torrent streamer, cyber media player & cross-device sync",
-      "developer": "Chouaibe \u00b7 Antigravity",
+      "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Media & Video",
       "version": "1.2.0",
@@ -327,7 +327,7 @@
       "id": "bt-battery-tray",
       "name": "BT Battery Tray",
       "subtitle": "Windows system tray battery monitor for Bluetooth mouse, keyboard & earbuds",
-      "developer": "Chouaibe \u00b7 Antigravity",
+      "developer": "Chouaibe · Antigravity",
       "platform": "windows",
       "category": "Productivity",
       "version": "1.0.0",
@@ -361,7 +361,7 @@
       "description": "Never get caught with a dead wireless mouse or earbuds mid-meeting. BT Battery Tray sits quietly in your Windows 10/11 system tray, displaying real-time Bluetooth battery levels for all connected peripherals with customizable low-battery notifications and automatic GitHub updates.",
       "highlights": [
         "Live tray icon for Bluetooth mouse, keyboard & earbuds",
-        "Zero bloat \u2014 compiles cleanly with native Windows .NET",
+        "Zero bloat — compiles cleanly with native Windows .NET",
         "Low-battery desktop notifications",
         "Automatic background self-updates from GitHub"
       ]
@@ -370,7 +370,7 @@
       "id": "feather-os",
       "name": "FeatherOS",
       "subtitle": "Ultra-lightweight Windows-style OS & 5-layer security fortress for old laptops",
-      "developer": "Chouaibe \u00b7 Antigravity",
+      "developer": "Chouaibe · Antigravity",
       "platform": "windows",
       "category": "System & OS",
       "version": "1.0.0",
@@ -397,7 +397,7 @@
         "140MB RAM"
       ],
       "whatsNew": [
-        "Dual-boot directly from Windows with Q4OS Windows Setup \u2014 zero BIOS or USB required.",
+        "Dual-boot directly from Windows with Q4OS Windows Setup — zero BIOS or USB required.",
         "5-Layer Security Fortress: UFW firewall, Cloudflare/Quad9 malware DNS shield, and daily ClamAV scan.",
         "AI Remote Auto-Pilot checks remote-updates.sh every 15 minutes for zero-touch app installs."
       ],
