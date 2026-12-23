@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-23T05:27:15Z"
+    "updatedAt": "2026-12-23T05:51:48Z"
   },
   "apps": [
     {
@@ -20,8 +20,8 @@
       "developer": "Chouaibe \u00b7 Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "1.0.0",
-      "versionCode": 1,
+      "version": "1.0.1",
+      "versionCode": 2,
       "releaseDate": "2026-12-23",
       "sizeBytes": 1184844,
       "sizeLabel": "1.2 MB",
@@ -31,9 +31,9 @@
       "featured": true,
       "accentColor": "#0F766E",
       "icon": "assets/icons/sim-clean.png",
-      "downloadUrl": "apks/SimClean-v1.0.0.apk",
-      "fileName": "SimClean-v1.0.0.apk",
-      "sha256": "2dcae8fac8ac073e5fbb6fe38d9d8d9f42c1a84035dfb0615bcc10ccfda06c8d",
+      "downloadUrl": "apks/SimClean-v1.0.1.apk",
+      "fileName": "SimClean-v1.0.1.apk",
+      "sha256": "224b2a5af2265078d9bb91e49f38ba88d4a83d5010418be1d58f63721b511e1c",
       "packageId": "com.chouaibe.simclean",
       "githubRepo": "chouaibe-k/SimClean",
       "tags": [
@@ -44,8 +44,9 @@
         "Shizuku"
       ],
       "whatsNew": [
-        "Initial release: 1-tap toggle to hide dual SIM signal icons while keeping both SIMs online.",
-        "Quick Settings tile, 1-tap Shizuku setup (no PC), ADB fallback, and auto-updater."
+        "Fixed Grant via Shizuku button (R8/ProGuard rules for Shizuku UserService).",
+        "Added direct Shizuku fallback mode so toggling works even if pm grant is restricted.",
+        "Added cache-busting to the in-app auto-updater."
       ],
       "description": "SimClean hides the dual SIM mobile signal icons from your Android status bar (built for Motorola Edge 50 Fusion / Hello UI and Android 10-16) while keeping both SIMs 100% active for calls, SMS, and 5G/4G data. Includes a Quick Settings tile, 1-tap Shizuku setup (no PC required), ADB setup option, extra icon toggles (VoLTE, VoWiFi, etc.), and automatic updates.",
       "highlights": [
