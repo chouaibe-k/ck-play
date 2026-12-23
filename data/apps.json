@@ -10,14 +10,56 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-10T21:23:09Z"
+    "updatedAt": "2026-12-23T05:27:15Z"
   },
   "apps": [
+    {
+      "id": "sim-clean",
+      "name": "SimClean",
+      "subtitle": "Hide dual SIM signal icons in the status bar while keeping both SIMs active",
+      "developer": "Chouaibe \u00b7 Antigravity",
+      "platform": "android",
+      "category": "Tools & Utilities",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "releaseDate": "2026-12-23",
+      "sizeBytes": 1184844,
+      "sizeLabel": "1.2 MB",
+      "minOs": "Android 8.0+",
+      "rating": 5.0,
+      "downloads": 1,
+      "featured": true,
+      "accentColor": "#0F766E",
+      "icon": "assets/icons/sim-clean.png",
+      "downloadUrl": "apks/SimClean-v1.0.0.apk",
+      "fileName": "SimClean-v1.0.0.apk",
+      "sha256": "2dcae8fac8ac073e5fbb6fe38d9d8d9f42c1a84035dfb0615bcc10ccfda06c8d",
+      "packageId": "com.chouaibe.simclean",
+      "githubRepo": "chouaibe-k/SimClean",
+      "tags": [
+        "Android",
+        "Dual SIM",
+        "Status Bar",
+        "Motorola",
+        "Shizuku"
+      ],
+      "whatsNew": [
+        "Initial release: 1-tap toggle to hide dual SIM signal icons while keeping both SIMs online.",
+        "Quick Settings tile, 1-tap Shizuku setup (no PC), ADB fallback, and auto-updater."
+      ],
+      "description": "SimClean hides the dual SIM mobile signal icons from your Android status bar (built for Motorola Edge 50 Fusion / Hello UI and Android 10-16) while keeping both SIMs 100% active for calls, SMS, and 5G/4G data. Includes a Quick Settings tile, 1-tap Shizuku setup (no PC required), ADB setup option, extra icon toggles (VoLTE, VoWiFi, etc.), and automatic updates.",
+      "highlights": [
+        "Hides dual SIM status bar icons without disabling either SIM",
+        "1-tap Shizuku setup (no PC) or one-time ADB permission grant",
+        "Quick Settings tile for instant 1-swipe toggling",
+        "Built-in automatic update checker"
+      ]
+    },
     {
       "id": "callvault",
       "name": "CallVault",
       "subtitle": "Cellular & WhatsApp/VoIP call recorder with Speakerphone Mute-Fix, Google Drive backup & 1-tap sharing",
-      "developer": "Chouaibe · Antigravity",
+      "developer": "Chouaibe \u00b7 Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
       "version": "1.1.1",
@@ -50,18 +92,18 @@
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
-        "Fixes cellular Loudspeaker ON → OFF mute bug (Safe Speaker Toggle Guard)",
+        "Fixes cellular Loudspeaker ON \u2192 OFF mute bug (Safe Speaker Toggle Guard)",
         "Auto-records Phone Calls, WhatsApp, Telegram, Messenger, Signal, Viber, Zoom & Teams",
         "Google Drive cloud backup (Auto-sync, Wi-Fi-only option, Instant Bridge & Direct OAuth 2.0)",
         "1-tap Share audio files (.m4a/.wav) or Google Drive links to WhatsApp, Gmail & more",
-        "Interactive waveform player with speed control (0.75x–2x) & Voice Clarity Gain Boost"
+        "Interactive waveform player with speed control (0.75x\u20132x) & Voice Clarity Gain Boost"
       ]
     },
     {
       "id": "novastream-iptv",
       "name": "NovaStream IPTV",
       "subtitle": "Cinema-grade IPTV player with Netflix UI & built-in VPN shield",
-      "developer": "Chouaibe · Antigravity",
+      "developer": "Chouaibe \u00b7 Antigravity",
       "platform": "android",
       "category": "Media & Video",
       "version": "1.4.0",
@@ -100,14 +142,14 @@
         "Built-in Encrypted DNS-over-HTTPS Shield",
         "Custom SOCKS5 / HTTP Proxy Tunnel support",
         "Fast Xtream Codes login & automatic updates",
-        "Zero ads, zero trackers — direct signed APK"
+        "Zero ads, zero trackers \u2014 direct signed APK"
       ]
     },
     {
       "id": "phonecam",
       "name": "PhoneCam",
       "subtitle": "Turn your Android phone into a low-latency Windows PC virtual webcam",
-      "developer": "Chouaibe · Antigravity",
+      "developer": "Chouaibe \u00b7 Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
       "version": "1.0.0",
@@ -152,7 +194,7 @@
       "id": "aegisguard-security",
       "name": "AegisGuard Security",
       "subtitle": "Real-time anti-spyware, camera/mic snooping & call wiretap fortress",
-      "developer": "Chouaibe · Antigravity",
+      "developer": "Chouaibe \u00b7 Antigravity",
       "platform": "android",
       "category": "Security",
       "version": "1.0.0",
@@ -191,14 +233,14 @@
         "Call eavesdropping & wiretapping detection",
         "Accessibility keylogger & OTP snoop guard",
         "Multi-stage stalkerware & APK heuristic scanner",
-        "100% on-device privacy — zero cloud telemetry"
+        "100% on-device privacy \u2014 zero cloud telemetry"
       ]
     },
     {
       "id": "omnifetch-downloader",
       "name": "OmniFetch Downloader",
       "subtitle": "Universal 4K video, clean watermark-free TikTok & MP3 audio downloader",
-      "developer": "Chouaibe · Antigravity",
+      "developer": "Chouaibe \u00b7 Antigravity",
       "platform": "android",
       "category": "Media & Video",
       "version": "1.0.0",
@@ -242,7 +284,7 @@
       "id": "torrentpulse",
       "name": "TorrentPulse",
       "subtitle": "Fast mobile torrent streamer, cyber media player & cross-device sync",
-      "developer": "Chouaibe · Antigravity",
+      "developer": "Chouaibe \u00b7 Antigravity",
       "platform": "android",
       "category": "Media & Video",
       "version": "1.2.0",
@@ -285,7 +327,7 @@
       "id": "bt-battery-tray",
       "name": "BT Battery Tray",
       "subtitle": "Windows system tray battery monitor for Bluetooth mouse, keyboard & earbuds",
-      "developer": "Chouaibe · Antigravity",
+      "developer": "Chouaibe \u00b7 Antigravity",
       "platform": "windows",
       "category": "Productivity",
       "version": "1.0.0",
@@ -319,7 +361,7 @@
       "description": "Never get caught with a dead wireless mouse or earbuds mid-meeting. BT Battery Tray sits quietly in your Windows 10/11 system tray, displaying real-time Bluetooth battery levels for all connected peripherals with customizable low-battery notifications and automatic GitHub updates.",
       "highlights": [
         "Live tray icon for Bluetooth mouse, keyboard & earbuds",
-        "Zero bloat — compiles cleanly with native Windows .NET",
+        "Zero bloat \u2014 compiles cleanly with native Windows .NET",
         "Low-battery desktop notifications",
         "Automatic background self-updates from GitHub"
       ]
@@ -328,7 +370,7 @@
       "id": "feather-os",
       "name": "FeatherOS",
       "subtitle": "Ultra-lightweight Windows-style OS & 5-layer security fortress for old laptops",
-      "developer": "Chouaibe · Antigravity",
+      "developer": "Chouaibe \u00b7 Antigravity",
       "platform": "windows",
       "category": "System & OS",
       "version": "1.0.0",
@@ -355,7 +397,7 @@
         "140MB RAM"
       ],
       "whatsNew": [
-        "Dual-boot directly from Windows with Q4OS Windows Setup — zero BIOS or USB required.",
+        "Dual-boot directly from Windows with Q4OS Windows Setup \u2014 zero BIOS or USB required.",
         "5-Layer Security Fortress: UFW firewall, Cloudflare/Quad9 malware DNS shield, and daily ClamAV scan.",
         "AI Remote Auto-Pilot checks remote-updates.sh every 15 minutes for zero-touch app installs."
       ],
