@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-23T06:02:08Z"
+    "updatedAt": "2026-12-23T06:06:40Z"
   },
   "apps": [
     {
@@ -20,10 +20,10 @@
       "developer": "Chouaibe \u00b7 Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "1.0.2",
-      "versionCode": 3,
+      "version": "1.1.0",
+      "versionCode": 4,
       "releaseDate": "2026-12-23",
-      "sizeBytes": 1184844,
+      "sizeBytes": 1201228,
       "sizeLabel": "1.2 MB",
       "minOs": "Android 8.0+",
       "rating": 5.0,
@@ -31,9 +31,9 @@
       "featured": true,
       "accentColor": "#0F766E",
       "icon": "assets/icons/sim-clean.png",
-      "downloadUrl": "apks/SimClean-v1.0.2.apk",
-      "fileName": "SimClean-v1.0.2.apk",
-      "sha256": "4863f53dadb061880c5ac22be8d74b29b6d611d4e3e823ccf2dcd0a0391ca4a0",
+      "downloadUrl": "apks/SimClean-v1.1.0.apk",
+      "fileName": "SimClean-v1.1.0.apk",
+      "sha256": "18a45717b24331b3199a7924aaa9fa075698cca94f4658461321c68294850abf",
       "packageId": "com.chouaibe.simclean",
       "githubRepo": "chouaibe-k/SimClean",
       "tags": [
@@ -44,8 +44,8 @@
         "Shizuku"
       ],
       "whatsNew": [
-        "Automatic background update download & install prompt on launch.",
-        "Added Rotation Lock / Phone Outline (rotate) status bar toggle."
+        "Added Individual SIM Control (SIM 1 / SIM 2) toggles via Shizuku so you can choose which SIM to turn off and hide.",
+        "Removed the Rotation Lock option."
       ],
       "description": "SimClean hides the dual SIM mobile signal icons from your Android status bar (built for Motorola Edge 50 Fusion / Hello UI and Android 10-16) while keeping both SIMs 100% active for calls, SMS, and 5G/4G data. Includes a Quick Settings tile, 1-tap Shizuku setup (no PC required), ADB setup option, extra icon toggles (VoLTE, VoWiFi, etc.), and automatic updates.",
       "highlights": [
