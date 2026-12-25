@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-25T11:54:00Z"
+    "updatedAt": "2026-12-25T17:26:00Z"
   },
   "apps": [
     {
@@ -62,8 +62,8 @@
       "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "2.5.0",
-      "versionCode": 15,
+      "version": "2.5.1",
+      "versionCode": 16,
       "releaseDate": "2026-12-25",
       "sizeBytes": 2043801,
       "sizeLabel": "2.0 MB",
@@ -74,9 +74,9 @@
       "featuredBadge": "New Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v2.5.0.apk",
-      "fileName": "CallVault-v2.5.0.apk",
-      "sha256": "dfdd823de7b28894128566df7f700e73e4a3a77516c0175927eba0394ed836fc",
+      "downloadUrl": "apks/CallVault-v2.5.1.apk",
+      "fileName": "CallVault-v2.5.1.apk",
+      "sha256": "1e2a3cb3cff2fb9576820a2af9ba19cd1bf444fb5c84d5fee2c7a5fe24e7da1c",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
@@ -86,9 +86,8 @@
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Switched Normal Call default engine from VOICE_RECOGNITION to Unprocessed Raw Audio (zero Qualcomm voice DSP conflict) + added Top Mic (Camcorder) option.",
-        "Big 1-tap engine chips (Raw, Top Mic, Std Mic, Voice Rec) right at the top of the Guard tab next to Copy Log.",
-        "Restored full speakerphone recording + added prominent red 1-tap CallVault Audio Helper alert banner if Android turns Accessibility off."
+        "Upgraded Callee Voice Auto-Leveler for Unprocessed Raw Audio: adaptive noise-floor tracker + up to +28 dB upward speech boost lifts quiet remote callee voice clearly without amplifying silence or clipping your own voice.",
+        "Keeps working Speaker ON → OFF settings and audio source 100% untouched."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
