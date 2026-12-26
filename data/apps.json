@@ -10,9 +10,53 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-26T06:06:00Z"
+    "updatedAt": "2026-12-26T06:29:11Z"
   },
   "apps": [
+    {
+      "id": "sovereign-agent",
+      "name": "SovereignAgent",
+      "subtitle": "Self-hosted personal autonomous AI synced instantaneously with your Windows PC",
+      "developer": "Chouaibe · Antigravity",
+      "platform": "android",
+      "category": "AI & Automation",
+      "version": "1.1.0",
+      "versionCode": 2,
+      "releaseDate": "2026-12-26",
+      "sizeBytes": 2947844,
+      "sizeLabel": "2.9 MB",
+      "minOs": "Android 8.0+",
+      "rating": 5.0,
+      "downloads": 1,
+      "featured": true,
+      "accentColor": "#059669",
+      "icon": "assets/icons/sovereign-agent.png",
+      "downloadUrl": "apks/SovereignAgent-v1.1.0.apk",
+      "fileName": "SovereignAgent-v1.1.0.apk",
+      "sha256": "b23171c2be9c5c11fd8707bb41328bebc81e04cb849062fd9fbf8fed19be2d36",
+      "packageId": "com.chouaibe.sovereignagent",
+      "githubRepo": "chouaibe-k/sovereign-agent",
+      "tags": [
+        "Android",
+        "AI Agent",
+        "Local LLM",
+        "Ollama",
+        "Live Sync",
+        "Direct APK"
+      ],
+      "whatsNew": [
+        "Initial Android release with simultaneous, instantaneous PC ↔ Phone live sync over SSE.",
+        "1-tap Wi-Fi Auto-Scan to discover your Windows PC running SovereignAgent on port 4321.",
+        "Built-in zero-cooldown auto-updater with multi-mirror APK fallback."
+      ],
+      "description": "SovereignAgent connects your Android phone directly to your self-hosted SovereignAgent running on your Windows PC — zero Google platform restrictions, powered by local Ollama open-weight models or any OpenAI-compatible API (OpenRouter, DeepSeek, Groq, LM Studio). Every message, streaming reply, shell execution, tool approval, system rule, memory edit, and setting updates simultaneously and instantaneously on both your phone and PC.",
+      "highlights": [
+        "Simultaneous real-time PC ↔ Android sync (chats, streaming tokens, shell outputs, approvals, rules, memory, settings)",
+        "1-tap Wi-Fi Auto-Scan plus saved Tailscale / remote PC profiles",
+        "Hybrid Ollama local models + OpenRouter / DeepSeek / Groq / Custom APIs",
+        "Built-in instant auto-updater on every app launch"
+      ]
+    },
     {
       "id": "sim-clean",
       "name": "SimClean",
