@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-26T11:00:00Z"
+    "updatedAt": "2026-12-26T15:23:00Z"
   },
   "apps": [
     {
@@ -106,8 +106,8 @@
       "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "3.2.0",
-      "versionCode": 19,
+      "version": "3.3.0",
+      "versionCode": 20,
       "releaseDate": "2026-12-26",
       "sizeBytes": 2060181,
       "sizeLabel": "2.0 MB",
@@ -118,9 +118,9 @@
       "featuredBadge": "New Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v3.2.0.apk",
-      "fileName": "CallVault-v3.2.0.apk",
-      "sha256": "82ec90a0b95ec000c181a90bbd5ddd198c3fee25420d86b12c6643387c0ba4b6",
+      "downloadUrl": "apks/CallVault-v3.3.0.apk",
+      "fileName": "CallVault-v3.3.0.apk",
+      "sha256": "6c41c443f481d76f5b81471eceb44422fb9c4d10c6a42da29af2161a0d5c3faf",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
@@ -130,9 +130,9 @@
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Louder, Clearer Callee Voice: Dual-Side Broadcast Auto-Leveler fixes quiet-callee gating after loud local speech, boosts remote voices up to +31 dB, equalizes both sides, and adds +7 dB LoudnessEnhancer playback clarity.",
-        "Automatic VoIP Callee Names: captures the exact callee name across WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Teams, Zoom, Meet, Discord, LINE, Instagram, IMO & Botim via CallStyle notifications and deep multi-window scanning.",
-        "Preserves your working Speakerphone settings untouched."
+        "Compact Call Cards: smaller caller/phone number rows, play button, and action icons so nearly twice as many calls fit cleanly on screen.",
+        "Categorized by Dates: calls are grouped under clean date headers (Today, Yesterday, Thu 24 Dec…) with per-day call counts.",
+        "Zero changes to the working recording engine or speakerphone settings."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
