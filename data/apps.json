@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-25T17:26:00Z"
+    "updatedAt": "2026-12-26T05:50:00Z"
   },
   "apps": [
     {
@@ -62,32 +62,34 @@
       "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "2.5.1",
-      "versionCode": 16,
-      "releaseDate": "2026-12-25",
-      "sizeBytes": 2043801,
+      "version": "3.0.0",
+      "versionCode": 17,
+      "releaseDate": "2026-12-26",
+      "sizeBytes": 2076649,
       "sizeLabel": "2.0 MB",
       "minOs": "Android 8.0+",
       "rating": 5.0,
       "downloads": 1,
       "featured": true,
-      "featuredBadge": "New Release",
+      "featuredBadge": "Major Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v2.5.1.apk",
-      "fileName": "CallVault-v2.5.1.apk",
-      "sha256": "1e2a3cb3cff2fb9576820a2af9ba19cd1bf444fb5c84d5fee2c7a5fe24e7da1c",
+      "downloadUrl": "apks/CallVault-v3.0.0.apk",
+      "fileName": "CallVault-v3.0.0.apk",
+      "sha256": "6e2cbfb14d5c16e82ebb564c18057253f7383855638745ba7d3be73c0b4ce2da",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
         "WhatsApp",
         "VoIP",
+        "Shizuku HD",
         "Google Drive",
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Upgraded Callee Voice Auto-Leveler for Unprocessed Raw Audio: adaptive noise-floor tracker + up to +28 dB upward speech boost lifts quiet remote callee voice clearly without amplifying silence or clipping your own voice.",
-        "Keeps working Speaker ON → OFF settings and audio source 100% untouched."
+        "NEW Shizuku HD Direct VOICE_CALL Engine (no root): captures crystal-clear, equal-volume two-way cellular call audio directly from the modem mix (works on Earpiece, Speakerphone & Bluetooth) with ZERO Speaker ON → OFF mute.",
+        "1-tap Shizuku authorization banner right on the Calls & Guard tabs.",
+        "WhatsApp & VoIP calls continue recording normally via Accessibility."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
