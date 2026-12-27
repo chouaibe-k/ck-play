@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-26T17:58:00Z"
+    "updatedAt": "2026-12-27T11:32:00Z"
   },
   "apps": [
     {
@@ -106,9 +106,9 @@
       "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "3.5.0",
-      "versionCode": 22,
-      "releaseDate": "2026-12-26",
+      "version": "3.6.0",
+      "versionCode": 23,
+      "releaseDate": "2026-12-27",
       "sizeBytes": 2076569,
       "sizeLabel": "2.0 MB",
       "minOs": "Android 8.0+",
@@ -118,9 +118,9 @@
       "featuredBadge": "New Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v3.5.0.apk",
-      "fileName": "CallVault-v3.5.0.apk",
-      "sha256": "a8c6a49afbb6481cd783ec8cd72a7c9053d65c35bc16043d2f62602f48b2044e",
+      "downloadUrl": "apks/CallVault-v3.6.0.apk",
+      "fileName": "CallVault-v3.6.0.apk",
+      "sha256": "8b95f357ac83462021c50aaf7c71d9c78d023a8464fe13580e333dc9fe636c91",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
@@ -130,9 +130,9 @@
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Fixed WhatsApp & VoIP calls showing as 'Normal Call': recognizes Android 15/16 Telecom SELF_MANAGED VoIP calls and captures the callee's real name automatically.",
-        "Expanded ongoing VoIP call notification extraction (CallStyle actions, timers, EXTRA_TEXT) + CallLog PhoneAccount VoIP detection.",
-        "Zero changes to your working audio boost or speakerphone settings."
+        "Fixed Normal Cellular Calls recording silence: locked cellular calls onto VOICE_RECOGNITION so waiting 2+ seconds to connect never switches to OS-silenced MIC/UNPROCESSED.",
+        "Live OS silence check measures raw PCM before filtering and only re-attaches VOICE_RECOGNITION if Android genuinely flags clientSilenced=true.",
+        "Keeps working WhatsApp recording, VoIP callee names, and Speakerphone Guard untouched."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
