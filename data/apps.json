@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-27T12:34:00Z"
+    "updatedAt": "2026-12-29T16:22:00Z"
   },
   "apps": [
     {
@@ -106,10 +106,10 @@
       "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "3.7.0",
-      "versionCode": 24,
-      "releaseDate": "2026-12-27",
-      "sizeBytes": 2076569,
+      "version": "3.8.0",
+      "versionCode": 25,
+      "releaseDate": "2026-12-29",
+      "sizeBytes": 2092953,
       "sizeLabel": "2.0 MB",
       "minOs": "Android 8.0+",
       "rating": 5.0,
@@ -118,9 +118,9 @@
       "featuredBadge": "New Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v3.7.0.apk",
-      "fileName": "CallVault-v3.7.0.apk",
-      "sha256": "9a521ef76a05b07231ea5f0458b543ae1cadd5626febb63c9272f292812a3df4",
+      "downloadUrl": "apks/CallVault-v3.8.0.apk",
+      "fileName": "CallVault-v3.8.0.apk",
+      "sha256": "883715a7e6a3d957e8e70633b79782ddcb522fb270c4125b57d831761f6839d1",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
@@ -130,9 +130,11 @@
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Bulletproof WhatsApp & VoIP Call Detection (4 independent signals): real-time AudioRecordingCallback, AudioPlaybackCallback, AudioManager mode, and Accessibility live connected-call detection.",
-        "Self-healing call flags and auto-pause of CallVault's own player on incoming calls so Normal Calls and WhatsApp Calls never block each other.",
-        "Keeps working Normal Call recording, callee auto-leveler, and Speakerphone Guard 100% untouched."
+        "Universal Cloud Backup (Works for Everyone!): added 3 new automatic backup providers alongside Google Drive.",
+        "Sync Folder (OneDrive / Dropbox / MEGA / Syncthing / SD Card): pick any phone or SD folder once with zero logins or API setup — works even offline.",
+        "WebDAV Cloud: connect directly to Nextcloud, pCloud, Koofr, Box, Yandex Disk, or Synology/QNAP NAS.",
+        "Telegram Private Cloud: free unlimited private backup with 1-tap Auto-Detect Chat ID.",
+        "Zero changes to the working recording engine, caller name detection, audio boost, or Speakerphone Guard."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
