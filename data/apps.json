@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-29T17:02:00Z"
+    "updatedAt": "2026-12-29T17:18:00Z"
   },
   "apps": [
     {
@@ -106,10 +106,10 @@
       "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "3.8.1",
-      "versionCode": 26,
+      "version": "3.8.2",
+      "versionCode": 27,
       "releaseDate": "2026-12-29",
-      "sizeBytes": 2092949,
+      "sizeBytes": 2092953,
       "sizeLabel": "2.0 MB",
       "minOs": "Android 8.0+",
       "rating": 5.0,
@@ -118,9 +118,9 @@
       "featuredBadge": "New Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v3.8.1.apk",
-      "fileName": "CallVault-v3.8.1.apk",
-      "sha256": "cab93723c3c797fc39caced12d7654ce55ebbcb33378d1bd07769a470d4bfac0",
+      "downloadUrl": "apks/CallVault-v3.8.2.apk",
+      "fileName": "CallVault-v3.8.2.apk",
+      "sha256": "7d02f280151ad61c2c53e1b8f504a74c63854b4f97ffef40f0af6279f3f57b79",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
@@ -130,10 +130,9 @@
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Proper Sortable Filenames: recordings are now named date-first with callee name & phone number (e.g. 2026-12-29_14-52-51 - Mum - +23051234567 (Normal Call).wav) so they sort cleanly by date.",
-        "Automatic In-Place Drive Rename: existing local and already-uploaded Google Drive recordings automatically rename in place without re-uploading audio.",
-        "Auto-Stop Playback on Close/Minimize: listening to a recording stops immediately when you minimize or close CallVault.",
-        "Cleaner Cloud Backup Screen: once signed in to Google Drive or another cloud, the Sign-In and provider setup cards automatically hide."
+        "Collapsible Day Sections: tap any date header (Today, Yesterday, etc.) to collapse or expand all calls for that day.",
+        "Smart Playback Lifecycle: recording playback stays active when you minimize CallVault (Home / switching apps) and stops immediately when you close the app (Back or swiped closed from Recents).",
+        "Includes all v3.8.1 improvements: date-first sortable filenames with callee name & phone number, automatic in-place Drive rename, and hidden Sign-In card once connected."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
