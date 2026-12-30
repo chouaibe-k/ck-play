@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-30T07:01:00Z"
+    "updatedAt": "2026-12-30T15:11:30Z"
   },
   "apps": [
     {
@@ -106,8 +106,8 @@
       "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "3.8.4",
-      "versionCode": 29,
+      "version": "3.8.5",
+      "versionCode": 30,
       "releaseDate": "2026-12-30",
       "sizeBytes": 2142101,
       "sizeLabel": "2.0 MB",
@@ -118,9 +118,9 @@
       "featuredBadge": "New Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v3.8.4.apk",
-      "fileName": "CallVault-v3.8.4.apk",
-      "sha256": "ee727c43d712b78cca867e862138cc54ad43deb93c68679ff20da9d6f2449c65",
+      "downloadUrl": "apks/CallVault-v3.8.5.apk",
+      "fileName": "CallVault-v3.8.5.apk",
+      "sha256": "b85c5bd5d5a90298e1740e5ca03d2b094b6bd0a18569676bc9f7ec134afe7408",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
@@ -130,9 +130,9 @@
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Fixed Red Cloud Upload Failures After 1 Hour: Google Drive background uploads now bind directly to your signed-in Gmail account, evict expired Play Services cached tokens via GoogleAuthUtil.clearToken, and auto-retry silently on HTTP 401/404.",
-        "Clear Upload Diagnostics & 1-Tap Recovery: tapping a red cloud icon shows the exact previous error while retrying, and the Cloud tab displays any failed upload reason with a 1-tap Refresh Google Sign-In & Retry button.",
-        "Zero changes to your working recording engine, caller-name protection, audio boost, or Speakerphone Guard."
+        "Fixed Stuck / Phantom WhatsApp Recordings After Hangup: cleared stale cached live-call flags on hangup so ended WhatsApp calls never re-trigger a phantom recording.",
+        "Auto-Stop Stuck Communication Mode: if WhatsApp leaves AudioManager stuck in MODE_IN_COMMUNICATION after hanging up with no active mic/playback/UI, CallVault automatically stops & saves cleanly after 4 seconds.",
+        "Added a 1.5s earpiece playback grace window so listening to recordings never false-triggers VoIP detection."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
