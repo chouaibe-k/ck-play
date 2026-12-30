@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-29T17:18:00Z"
+    "updatedAt": "2026-12-30T06:17:30Z"
   },
   "apps": [
     {
@@ -106,9 +106,9 @@
       "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "3.8.2",
-      "versionCode": 27,
-      "releaseDate": "2026-12-29",
+      "version": "3.8.3",
+      "versionCode": 28,
+      "releaseDate": "2026-12-30",
       "sizeBytes": 2092953,
       "sizeLabel": "2.0 MB",
       "minOs": "Android 8.0+",
@@ -118,9 +118,9 @@
       "featuredBadge": "New Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v3.8.2.apk",
-      "fileName": "CallVault-v3.8.2.apk",
-      "sha256": "7d02f280151ad61c2c53e1b8f504a74c63854b4f97ffef40f0af6279f3f57b79",
+      "downloadUrl": "apks/CallVault-v3.8.3.apk",
+      "fileName": "CallVault-v3.8.3.apk",
+      "sha256": "2a29e7c6aaf262d2c6cfc4f6c0bb2f78be96582ce5a7ca175a4b45c5013fcfae",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
@@ -130,9 +130,9 @@
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Collapsible Day Sections: tap any date header (Today, Yesterday, etc.) to collapse or expand all calls for that day.",
-        "Smart Playback Lifecycle: recording playback stays active when you minimize CallVault (Home / switching apps) and stops immediately when you close the app (Back or swiped closed from Recents).",
-        "Includes all v3.8.1 improvements: date-first sortable filenames with callee name & phone number, automatic in-place Drive rename, and hidden Sign-In card once connected."
+        "Fixed Caller Name Overwrite During WhatsApp/VoIP Calls: getting an incoming normal phone call while on WhatsApp (or another VoIP app) no longer replaces the initial WhatsApp caller name with the interrupting cellular caller.",
+        "Call-Waiting Protection: mid-call incoming cellular alerts also can no longer overwrite an active normal call's name.",
+        "Includes collapsible day sections, minimize-safe background playback, date-first sortable filenames, and Universal Cloud Backup."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
