@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-30T15:11:30Z"
+    "updatedAt": "2026-12-30T15:48:00Z"
   },
   "apps": [
     {
@@ -106,10 +106,10 @@
       "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "3.8.5",
-      "versionCode": 30,
+      "version": "3.9.0",
+      "versionCode": 31,
       "releaseDate": "2026-12-30",
-      "sizeBytes": 2142101,
+      "sizeBytes": 2142105,
       "sizeLabel": "2.0 MB",
       "minOs": "Android 8.0+",
       "rating": 5.0,
@@ -118,9 +118,9 @@
       "featuredBadge": "New Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v3.8.5.apk",
-      "fileName": "CallVault-v3.8.5.apk",
-      "sha256": "b85c5bd5d5a90298e1740e5ca03d2b094b6bd0a18569676bc9f7ec134afe7408",
+      "downloadUrl": "apks/CallVault-v3.9.0.apk",
+      "fileName": "CallVault-v3.9.0.apk",
+      "sha256": "d4d51d8d98b3285a667c793e433b8ba82ba5b1e36101d5494fb0899abf005da3",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
@@ -130,9 +130,9 @@
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Fixed Stuck / Phantom WhatsApp Recordings After Hangup: cleared stale cached live-call flags on hangup so ended WhatsApp calls never re-trigger a phantom recording.",
-        "Auto-Stop Stuck Communication Mode: if WhatsApp leaves AudioManager stuck in MODE_IN_COMMUNICATION after hanging up with no active mic/playback/UI, CallVault automatically stops & saves cleanly after 4 seconds.",
-        "Added a 1.5s earpiece playback grace window so listening to recordings never false-triggers VoIP detection."
+        "Only Save Answered Calls (Skip Ringing!): automatically skips unanswered/ringing-only Normal & WhatsApp calls so they never clutter your Calls list or Google Drive.",
+        "Lossless Leading Ring Trimmer: trims off dialing/ringing seconds before the callee picks up (with a safety cushion so the first \"Hello\" is never clipped), toggleable in Settings.",
+        "Zero changes to your working audio capture engine, callee boost, or Speakerphone Guard."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
