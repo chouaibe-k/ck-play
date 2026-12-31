@@ -10,7 +10,7 @@
     "nativeApkVersion": "1.0.0",
     "nativeApkSize": "122 KB",
     "nativeApkSha256": "ff5617755af4f1ec2b5a3511cd289b3538f0ae72210ec50d427ccdc2075b84b4",
-    "updatedAt": "2026-12-30T15:48:00Z"
+    "updatedAt": "2026-12-31T10:09:00Z"
   },
   "apps": [
     {
@@ -106,9 +106,9 @@
       "developer": "Chouaibe · Antigravity",
       "platform": "android",
       "category": "Tools & Utilities",
-      "version": "3.9.0",
-      "versionCode": 31,
-      "releaseDate": "2026-12-30",
+      "version": "3.9.1",
+      "versionCode": 32,
+      "releaseDate": "2026-12-31",
       "sizeBytes": 2142105,
       "sizeLabel": "2.0 MB",
       "minOs": "Android 8.0+",
@@ -118,9 +118,9 @@
       "featuredBadge": "New Release",
       "accentColor": "#10B981",
       "icon": "assets/icons/callvault.png",
-      "downloadUrl": "apks/CallVault-v3.9.0.apk",
-      "fileName": "CallVault-v3.9.0.apk",
-      "sha256": "d4d51d8d98b3285a667c793e433b8ba82ba5b1e36101d5494fb0899abf005da3",
+      "downloadUrl": "apks/CallVault-v3.9.1.apk",
+      "fileName": "CallVault-v3.9.1.apk",
+      "sha256": "6b37095fb9bc16b3bfe55036ddc7055540de86e949617b2fd44e19385b6c9a9a",
       "packageId": "com.chouaibe.callvault",
       "tags": [
         "Call Recorder",
@@ -130,9 +130,9 @@
         "Speaker Fix"
       ],
       "whatsNew": [
-        "Only Save Answered Calls (Skip Ringing!): automatically skips unanswered/ringing-only Normal & WhatsApp calls so they never clutter your Calls list or Google Drive.",
-        "Lossless Leading Ring Trimmer: trims off dialing/ringing seconds before the callee picks up (with a safety cushion so the first \"Hello\" is never clipped), toggleable in Settings.",
-        "Zero changes to your working audio capture engine, callee boost, or Speakerphone Guard."
+        "Fixed 1-Hour Stuck \"Other VoIP Call\" Recording: removed USAGE_VOICE_COMMUNICATION_SIGNALLING false triggers from Dialer tones, Smart Connect/Phone Link, and Bluetooth audio.",
+        "Strict Unlisted VoIP Guard: unlisted Other VoIP calls now require an active un-silenced external VoIP microphone + MODE_IN_COMMUNICATION before starting.",
+        "Auto-Stop Stale Ghost Streams: any VoIP recording automatically stops after 5 seconds once the external VoIP mic, live call UI, and Telecom are all idle."
       ],
       "description": "CallVault automatically records normal cellular phone calls as well as WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, Viber, Microsoft Teams, Zoom, Google Meet, Discord, and LINE calls. Engineered specifically to eliminate the cellular loudspeaker ON/OFF mute bug found in other call recorders, CallVault never mutates AudioManager and safely hands off the microphone during speakerphone route changes. Includes automatic Google Drive cloud backup, 1-tap call sharing, Voice Clarity Gain Boost, and a built-in scrubbable waveform player.",
       "highlights": [
